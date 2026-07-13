@@ -6612,20 +6612,6 @@ static void __sde_crtc_idle_notify_work(struct kthread_work *work)
 	}
 }
 
-static void __sde_crtc_idle_notify_work_cmd_mode(struct kthread_work *work)
-{
-	struct sde_crtc *sde_crtc = container_of(work, struct sde_crtc,
-				idle_notify_work_cmd_mode.work);
-
-	if (!sde_crtc) {
-		SDE_ERROR("invalid sde crtc\n");
-	} else {
-		fm_stat.idle_status = true;
-		calc_fps(0,0);
-		pr_debug("idle timeout notified cmd mode\n");
-	}
-}
-
 /*
  * __sde_crtc_early_wakeup_work - trigger early wakeup from user space
  */

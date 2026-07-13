@@ -6556,3 +6556,4 @@ void sde_encoder_trigger_early_wakeup(struct drm_encoder *drm_enc)
 				SDE_ENC_RC_EVENT_EARLY_WAKEUP);
 		SDE_ATRACE_END("sde_encoder_resource_control");
 	}
+}
